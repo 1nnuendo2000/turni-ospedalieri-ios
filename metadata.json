@@ -1,0 +1,5 @@
+{
+  "name": "Turni Ospedalieri iOS",
+  "description": "A progressive web application (PWA) optimized for iOS to manage hospital shifts with automated generation and validation rules.",
+  "requestFramePermissions": []
+}
